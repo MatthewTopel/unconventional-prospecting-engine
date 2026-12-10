@@ -2,7 +2,7 @@
 
 Describe what you sell and who you sell to. Get 6-8 tailored, signal-based prospecting plays most reps never run, each with exactly where to find the leads and a first message ready to send.
 
-**Live demo:** (link added at publish)
+**Live demo:** https://matthewtopel.github.io/unconventional-prospecting-engine/
 
 ![screenshot](screenshot.png)
 
