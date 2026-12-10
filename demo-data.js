@@ -15,143 +15,143 @@ window.DEMO_DATA = [
       "tried": "Cold calling restaurants pulled from Google Maps and generic LinkedIn messages to owners."
     },
     "result": {
-      "icp_summary": "Independent restaurants with 1-3 locations and 15-60 employees, where the owner or general manager handles operations and payroll.",
+      "icp_summary": "Independent restaurants with 1 to 3 locations and 15 to 60 employees needing streamlined tip management and payroll.",
       "start_here": {
         "play_index": 0,
-        "reasoning": "Job postings for front-of-house managers or bookkeepers explicitly indicate administrative pain and internal hours being wasted on manual math, making them highly receptive to software that automates the process."
+        "reasoning": "Job postings for front-of-house managers represent an active operational transition where tip-handling procedures are heavily scrutinized."
       },
       "plays": [
         {
-          "name": "The Hiring Shift Manager Play",
-          "signal": "Restaurants posting jobs for General Managers, Front-of-House Managers, or Shift Supervisors where the listing mentions 'cash handling', 'daily closeout', or 'payroll administration'.",
-          "why_it_works": "When a restaurant hires or replaces management, administrative routines are heavily scrutinized, and the new hire is usually tasked with finding faster ways to handle closing shifts and tip distributions.",
+          "name": "The Shift Supervisor Hiring Wave",
+          "signal": "An independent restaurant is actively hiring front-of-house shift supervisors or floor managers on job boards.",
+          "why_it_works": "New floor managers take over daily tip pooling, tip-out reports, and end-of-night cash management, instantly feeling the administrative friction of manual systems.",
           "where": [
-            "Indeed (query: site:indeed.com restaurant manager 'payroll' OR 'tips')",
-            "Poached Jobs (poachedjobs.com - restaurant specific job board)",
-            "Glassdoor Job Openings",
-            "Local restaurant career pages found via Google Maps"
+            "Indeed job board restaurant searches",
+            "Poached Jobs local listings",
+            "Glassdoor local open roles",
+            "Company careers pages via Google site searches"
           ],
           "steps": [
-            "Filter job boards weekly for open FOH manager or GM roles in your target geographic area.",
-            "Check the job description to ensure administrative tasks like tip pooling or payroll are explicitly listed.",
-            "Find the restaurant owner or managing partner on LinkedIn using the company name from the job post.",
-            "Send a short, non-salesy message tying the hiring process to administrative ease for their new hire."
+            "Monitor local job boards weekly for restaurant shift supervisor or front-of-house manager openings.",
+            "Verify the restaurant fits the independent 1 to 3 location profile using Google Maps.",
+            "Find the owner or general manager on the restaurant's public website contact page.",
+            "Send a short, relevant message mentioning their open role and daily cash administration."
           ],
-          "message": "Hi [Name], saw you're expanding the team and hiring a new FOH manager at [Company]. Usually, onboarding new managers means spending hours training them on messy manual tip-out math and payroll syncing. We built an automated tip-management tool that plugs right into your POS so new managers skip the spreadsheet headache entirely. Worth a quick look next Tuesday?",
-          "next_step": "If they confirm interest, offer a 10-minute screen share showing how their specific POS syncs tip reports automatically, then send a proposal tailored to their location count.",
+          "message": "Hi [Name], noticed [Company] is hiring a new floor supervisor to handle shifts. When new managers step in, nightly tip-out reports and hour syncs with your POS usually become an immediate headache. Does handling tip pooling eat up a lot of your managers' time right now?",
+          "next_step": "When they confirm administrative hours are high, offer a quick screen share demonstrating how your POS hour sync and tip-out reports automate the process.",
           "effort": 2,
           "payoff": 4,
-          "why_reps_miss": "Reps typically target existing owners without realizing that an open management role signals a heavy administrative burden and a fresh decision-maker."
+          "why_reps_miss": "Reps usually look for owner titles on LinkedIn rather than watching entry-level management hiring trends that reveal internal operational strain."
         },
         {
-          "name": "The Liquor License Transfer Alert",
-          "signal": "Public state or municipal alcohol control board filings showing a change in restaurant ownership, business entity name, or liquor license transfer.",
-          "why_it_works": "New owners inherit existing staff and tip structures but have zero established payroll workflows, making them extremely eager to set up clean, automated systems from day one.",
+          "name": "Liquor License Ownership Transfers",
+          "signal": "A public state liquor control board database shows a recent change in restaurant license ownership or trade name.",
+          "why_it_works": "New operators must re-establish payroll and tip distribution on day one, making them highly receptive to setting up streamlined tech stacks early.",
           "where": [
-            "State Alcoholic Beverage Control (ABC) board public lookup portals",
-            "Local municipal business license registry websites",
-            "County clerk public record filings",
-            "OpenCorporates (opencorporates.com) for recent LLC formations in the hospitality sector"
+            "State Alcoholic Beverage Control (ABC) board public license transfer databases",
+            "County clerk business license filings",
+            "Local municipal business journal records",
+            "Secretary of State new entity filings"
           ],
           "steps": [
-            "Monitor local state ABC or county business filing updates monthly for newly issued restaurant liquor licenses.",
-            "Cross-reference the business address with Google Maps to confirm if it's an ownership change of an existing venue or a brand new spot.",
-            "Find the newly registered owner or principal via state business filings or LinkedIn.",
-            "Reach out directly congratulating them on the transition and offering a streamlined payroll setup."
+            "Pull monthly public records of liquor license transfers or new entity registrations for your target region.",
+            "Cross-reference the business name with Google Maps to confirm it is an independent restaurant.",
+            "Look up the business name on its official website to find the managing member or owner's email address.",
+            "Reach out referencing the recent license update and ask about their setup."
           ],
-          "message": "Hi [Name], saw the recent liquor license transfer filing for [Company]—congratulations on taking over the space. Setting up payroll and daily tip structures from scratch for an inherited staff is always a logistical hurdle. We help independent spots automate tip pooling and POS hour sync so you don't get buried in manual math. Open to seeing how it works?",
-          "next_step": "Acknowledge the major project of taking over a venue, validate their timeline, and book a brief discovery call to map out their current POS and staff size.",
+          "message": "Hi [Name], saw public records indicating you recently took over operations at [Company]. Setting up payroll and tip distribution from scratch is always a heavy lift. Are you keeping tip pooling simple or using a software setup for it?",
+          "next_step": "If they are still figuring out their operational setup, propose a brief 10-minute walkthrough of your tip-management software.",
           "effort": 4,
           "payoff": 5,
-          "why_reps_miss": "Most sales teams do not monitor dry government regulatory databases, leaving these high-intent ownership transitions completely untouched."
+          "why_reps_miss": "Most sales software cannot ingest government filings, so reps rely solely on social media instead of public administrative records."
         },
         {
-          "name": "The POS Ecosystem Expansion",
-          "signal": "Restaurants publicly announcing or displaying updates to their point-of-sale hardware/software ecosystem (e.g., Toast, Square, Clover partner badges on websites or social posts).",
-          "why_it_works": "Changing or upgrading a POS system causes massive friction with legacy payroll setups and tip-out sheets, forcing operators to look for modern, native integrations immediately.",
+          "name": "The POS Migration Trail",
+          "signal": "A restaurant announces or displays a new point-of-sale terminal brand on their public social channels or website.",
+          "why_it_works": "Changing POS hardware forces a complete overhaul of how hours and tips are tracked, creating an ideal window to introduce integrated software.",
           "where": [
-            "Restaurant websites (checking footer tech tags or integrated online ordering widgets)",
-            "Instagram and Facebook local restaurant tags showcasing new terminal installations",
-            "BuiltWith (builtwith.com) lookup for regional hospitality tech changes",
-            "Local Facebook restaurant owner groups"
+            "Restaurant Instagram and Facebook announcement posts",
+            "Website footer technology badges",
+            "Local food blogger restaurant review photos",
+            "BuiltWith technology lookup for restaurant domains"
           ],
           "steps": [
-            "Identify independent restaurants upgrading their POS through social media announcements or website badge changes.",
-            "Verify their current staff size (15-60 employees) via LinkedIn or Google Maps review volume.",
-            "Reach out acknowledging the recent tech upgrade and offering the missing link for tip management.",
-            "Reference their specific POS ecosystem in the outreach."
+            "Track local restaurant social feeds and review photos for new terminal installations.",
+            "Check the restaurant's official website to confirm independent ownership.",
+            "Find the general manager's contact details on the restaurant's team page.",
+            "Send an outreach note asking how the hardware transition went with hourly syncs."
           ],
-          "message": "Hi [Name], noticed you recently rolled out [POS System] at [Company]. Usually, once the new terminals are in, operators realize the default tip-out and payroll reporting still requires a ton of manual spreadsheet work. We built a direct integration for [POS System] that automates tip pooling entirely. Mind if I send a 60-second video of how it links up?",
-          "next_step": "Send a concise Loom video showing the exact POS integration workflow, then ask for a 10-minute chat to review pricing for their location.",
+          "message": "Hi [Name], noticed on your page that [Company] recently updated point-of-sale hardware. Transitioning registers often messes with hourly data syncs and tip-out calculations. How is the new system handling your end-of-shift reporting so far?",
+          "next_step": "If they mention friction with the new system's reporting, schedule a call to show how your software integrates directly with their POS.",
           "effort": 3,
           "payoff": 4,
-          "why_reps_miss": "Reps view POS platforms as competitors rather than integration goldmines where technical change creates an immediate buying window."
+          "why_reps_miss": "Reps look for static lists rather than monitoring ephemeral social media announcements and hardware updates."
         },
         {
-          "name": "The Yelp Review Sentiment Signal",
-          "signal": "Public Yelp or Google reviews mentioning service slowness, front-of-house friction, or high staff turnover, combined with public replies from the owner.",
-          "why_it_works": "High staff turnover and low morale often stem from unfair or messy tip distribution, which directly impacts customer service and is a hidden pain point for the owner.",
+          "name": "Outdoor Seating Permit Filings",
+          "signal": "A local municipal government issues a seasonal sidewalk café or outdoor dining expansion permit to a restaurant.",
+          "why_it_works": "Expanding seating capacity means adding staff and scaling shift complexity, making manual tip pooling unmanageable.",
           "where": [
-            "Yelp search for independent restaurants in target metros",
-            "Google Maps reviews filtered by lowest ratings with owner responses",
-            "OpenTable review trends",
-            "TripAdvisor restaurant feedback"
+            "City council public meeting minutes",
+            "Municipal department of transportation sidewalk café permit logs",
+            "Local zoning board public hearing notices",
+            "City business portal announcements"
           ],
           "steps": [
-            "Scan local restaurant reviews for mentions of staff turnover, new faces constantly, or service confusion.",
-            "Confirm the owner is active in responding to reviews (showing they care about operations).",
-            "Craft a tactful message focused entirely on back-of-house administrative relief that boosts team retention.",
-            "Never mention the bad reviews directly; focus on the operational root cause (payroll and tip stability)."
+            "Scan local government portal filings for newly approved outdoor dining or patio permits.",
+            "Verify the restaurant has 1 to 3 locations via their public website.",
+            "Locate the owner or general manager's email on the restaurant contact page.",
+            "Reach out regarding the patio expansion and staffing adjustments."
           ],
-          "message": "Hi [Name], running a tight ship at [Company] with a revolving door of front-of-house staff is exhausting. A lot of independent owners find that manual tip calculations cause quiet friction and turnover among servers. We automate tip pooling so payouts are transparent, fair, and done in minutes. Worth exploring how other local spots keep staff happy?",
-          "next_step": "Pivot the conversation to staff retention challenges, then demonstrate how transparent tip-out reports eliminate server disputes.",
+          "message": "Hi [Name], congratulations on the approved patio expansion for [Company]. Adding seasonal floor space usually means ramping up headcount and dealing with complex tip-out sheets. How are you planning to manage tip pooling for the expanded floor?",
+          "next_step": "Offer a quick demo showing how easy it is to scale tip distribution as headcount grows.",
           "effort": 3,
           "payoff": 3,
-          "why_reps_miss": "Reps are afraid to look at negative reviews, or they clumsily quote the reviews back to the owner, which kills trust instantly."
+          "why_reps_miss": "Municipal permit logs require manual searching or custom alerts that typical sales teams never configure."
         },
         {
-          "name": "The Local Restaurant Association Member Directory",
-          "signal": "New inductees or active members listed in state or city restaurant association directories and hospitality guilds.",
-          "why_it_works": "Independent operators who invest time in local associations are actively looking to network, solve operational bottlenecks, and adopt best practices recommended by peers.",
+          "name": "Local Restaurant Association Directory",
+          "signal": "An independent restaurant joins a regional chapter of a state hospitality or restaurant association.",
+          "why_it_works": "New association members are actively investing in business improvement and are open to peer-recommended operational tools.",
           "where": [
-            "State Restaurant Association member directories (e.g., Texas Restaurant Association, California Restaurant Association)",
-            "Local chapter rosters of the National Restaurant Association",
-            "Regional hospitality alliance attendee lists",
-            "Local chamber of commerce food and beverage committee rosters"
+            "State restaurant association new member welcome directories",
+            "Hospitality alliance sponsor pages",
+            "Local restaurant guild member lists",
+            "Annual culinary association program books"
           ],
           "steps": [
-            "Access public member directories on state or regional restaurant association websites.",
-            "Filter for independent operators matching the 1-3 location size criteria.",
-            "Connect with the principal owner or general manager on LinkedIn mentioning the shared association network.",
-            "Invite them to compare notes on current payroll and tip compliance hurdles."
+            "Review new member spotlights published by regional restaurant associations.",
+            "Cross-reference the business size against independent 1 to 3 location criteria.",
+            "Find the primary contact listed in the association directory or company website.",
+            "Send a warm introductory message referencing the association membership."
           ],
-          "message": "Hi [Name], saw you're active with the [State] Restaurant Association. Talking with other local independent owners lately, the biggest hidden drain on time is still manual tip-out math and payroll compliance. We built a streamlined tool specifically for restaurants your size. Open to a quick peer comparison next week?",
-          "next_step": "Leverage the association context to build instant credibility, share a brief case study of a fellow member, and schedule a demo.",
+          "message": "Hi [Name], saw that [Company] recently joined the regional restaurant association directory. As you look at ways to streamline operations this year, how much time does your team spend compiling tip reports each week?",
+          "next_step": "Use their answer to transition into a discussion about automating tip-out reports and payroll synchronization.",
           "effort": 2,
           "payoff": 3,
-          "why_reps_miss": "Reps rely solely on generic B2B databases and ignore niche trade association rosters where local buyers group together."
+          "why_reps_miss": "Association directories are viewed as static networking lists rather than active directories of buyers looking to optimize operations."
         },
         {
-          "name": "The New Location Expansion Permit",
-          "signal": "Commercial building permits, zoning filings, or health department permit applications for second or third location expansions.",
-          "why_it_works": "Expanding from one location to two instantly doubles administrative complexity; what worked on a single spreadsheet breaks down completely under multi-unit operations.",
+          "name": "The Website Footer Update",
+          "signal": "A restaurant updates its website copyright year or redesigns its digital ordering provider badge.",
+          "why_it_works": "A digital refresh indicates a renewed focus on back-office efficiency and modernizing legacy administrative workflows.",
           "where": [
-            "City building permit and zoning application portals",
-            "County health department new food service permit filings",
-            "Local business journal real estate expansion columns",
-            "Commercial real estate brokerage lease announcement press releases"
+            "Restaurant company website footers",
+            "Wayback Machine domain history checks",
+            "Local web design agency portfolio showcases",
+            "Online ordering portal vendor tags"
           ],
           "steps": [
-            "Review municipal building permit and health department filings monthly for restaurant construction or opening permits.",
-            "Match the applicant LLC or owner name against their existing single-location restaurant.",
-            "Reach out specifically to congratulate them on scaling to unit number two.",
-            "Position your software as the multi-location operational safeguard."
+            "Identify independent restaurants that recently updated their web presence or ordering tools.",
+            "Confirm the establishment operates between 1 and 3 locations.",
+            "Retrieve the owner or general manager's contact info from the contact page.",
+            "Reach out to inquire about their back-office tech stack."
           ],
-          "message": "Hi [Name], saw the health permit filing for the new [Company] location—congrats on expanding to a second spot. Going from one location to two usually turns payroll and tip management into a spreadsheet nightmare. We help multi-unit restaurants centralize hours and tips across locations instantly. Want to see how it saves hours before opening day?",
-          "next_step": "Tap into their excitement around expansion, discuss their timeline for opening the new kitchen, and map out a multi-unit software trial.",
-          "effort": 4,
-          "payoff": 5,
-          "why_reps_miss": "Most reps wait until a second location is fully open and struggling before reaching out, missing the critical pre-launch preparation window."
+          "message": "Hi [Name], noticed [Company] recently updated its online ordering setup. While you are modernizing your digital tools, have you looked at updating how your hours and tips sync together?",
+          "next_step": "If they show interest in modernizing back-office tasks, schedule a brief software demonstration.",
+          "effort": 3,
+          "payoff": 2,
+          "why_reps_miss": "Monitoring website footer updates requires meticulous tracking that outbound teams rarely prioritize over cold calling."
         }
       ]
     }
@@ -168,143 +168,154 @@ window.DEMO_DATA = [
       "tried": "Emailing managing partners directly and a booth at a state bar conference."
     },
     "result": {
-      "icp_summary": "Mid-size law firms with 50-500 employees seeking to protect client data, satisfy ethics rules, and train staff on cybersecurity.",
+      "icp_summary": "Mid-size law firms between 50 and 500 employees looking to manage security awareness and client confidentiality obligations.",
       "start_here": {
         "play_index": 0,
-        "reasoning": "The lateral partner hire play targets high-value decision-makers at the exact moment they are reviewing firm operations, bringing immediate credibility and a warm reason to reach out without cold pitching."
+        "reasoning": "Targeting new IT Director and COO hires provides a fresh decision-maker who is actively auditing current vendors and looking for ways to protect client data without adding administrative burden."
       },
       "plays": [
         {
-          "name": "The Lateral Partner Migration",
-          "signal": "A mid-size law firm recently announced the lateral hire of a senior partner or a new practice group leader from another firm.",
-          "why_it_works": "New partners often bring sensitive client lists and audit security posture immediately upon arrival, making the IT Director or Managing Partner hyper-focused on compliance and training gaps.",
+          "name": "New IT Leadership Arrival",
+          "signal": "A mid-size law firm appoints a new Director of Information Security or CIO.",
+          "why_it_works": "New technology leaders evaluate existing security tooling within their first ninety days and are eager to implement programs that demonstrate value to the managing partners.",
           "where": [
-            "Law360 Personnel Section",
-            "Above the Law career moves column",
-            "Firm news and press release pages",
-            "LinkedIn announcements filtered by mid-size law firms"
+            "LinkedIn company employee updates filtered by title",
+            "Law firm press release and news pages",
+            "State bar association membership directory announcements"
           ],
           "steps": [
-            "Monitor Law360 and LinkedIn weekly for lateral partner announcements in target regions.",
-            "Identify the firm's CIO, IT Director, or Managing Partner.",
-            "Verify firm headcount using LinkedIn or state bar directories to ensure 50-500 size.",
-            "Send a hyper-personalized note referencing the onboarding of the new practice group."
+            "Filter LinkedIn company pages for mid-size law firms that recently added a new CIO or IT Director.",
+            "Verify the firm size falls between 50 and 500 employees via the firm website or LinkedIn profile.",
+            "Locate the firm's main contact page for official communications.",
+            "Send a short introductory message referencing their recent transition."
           ],
-          "message": "Hi [Name], saw the announcement about [Partner Name] joining [Firm Name] to lead the new practice group. Every time a firm scales up with lateral partners, onboarding staff securely on client confidentiality rules becomes a massive lift. We help firms like yours run legal-specific phishing and security training that also grants CLE credits. Worth a quick chat on how we handle the onboarding data protection side?",
-          "next_step": "Acknowledge the reply, validate their focus on secure onboarding, and offer a 10-minute preview of the CLE-eligible training portal specifically designed for law firms.",
+          "message": "Hi [Name], saw you recently stepped in to lead IT at [Company]. While you are reviewing the security stack, I wanted to share that we build security awareness training specifically for law firms, complete with CLE credits for client confidentiality courses. Would you be open to a brief look at how we handle lawyer training?",
+          "next_step": "If they reply positively, offer a 15-minute screen share focusing on how the platform reduces administrative overhead for staff and attorneys alike.",
           "effort": 2,
           "payoff": 4,
-          "why_reps_miss": "Most reps look for tech spending triggers rather than organizational personnel changes that naturally create security bottlenecks."
+          "why_reps_miss": "Most reps wait for inbound inquiries instead of tracking leadership transitions during the critical first-month evaluation window."
         },
         {
-          "name": "ABA Model Rule Compliance Windows",
-          "signal": "State bar associations release updated ethics opinions or mandatory CLE deadlines regarding technology competence and data protection.",
-          "why_it_works": "Lawyers are legally required to complete CLE credits and maintain competence regarding cybersecurity under ABA Model Rule 1.1, creating instant urgency when deadlines approach.",
+          "name": "Lateral Partner Group Moves",
+          "signal": "A law firm announces the onboarding of a new lateral partner or a team of attorneys from another firm.",
+          "why_it_works": "Integrating incoming lawyers requires onboarding them onto firm networks and maintaining strict client confidentiality standards across multiple new endpoints.",
           "where": [
-            "State Bar Association CLE calendar pages",
-            "Legal ethics blogs (e.g., Legal Ethics Forum)",
-            "ABA Center for Professional Responsibility announcements",
-            "Google site search: site:americanbar.org cybersecurity ethics opinion"
+            "Law360 personnel moves section",
+            "Above the Law firm news",
+            "Firm website news and announcements page"
           ],
           "steps": [
-            "Track upcoming state bar CLE reporting deadlines across key target states.",
-            "Cross-reference reporting deadlines with mid-size firms in those states.",
-            "Prepare outreach highlighting how your training fulfills both cybersecurity awareness and ethics CLE requirements simultaneously.",
-            "Deploy sequence 45 days prior to the state reporting deadline."
+            "Monitor legal industry publications for announcements of lateral partner group additions to mid-size firms.",
+            "Check the hiring firm's headcount to ensure it matches the 50-500 employee target.",
+            "Identify the firm COO or Executive Director responsible for operational onboarding.",
+            "Reach out referencing the recent growth and the onboarding security checklist."
           ],
-          "message": "Hi [Name], with the upcoming state bar CLE reporting deadline approaching, I know your attorneys are scrambling for ethics and tech-competence credits. We provide security awareness training that doubles as CLE-eligible credits specifically built around client confidentiality. Are your attorneys set for their tech credits this cycle?",
-          "next_step": "Send a link to your course syllabus outlining exact CLE credit breakdowns by state, and suggest a brief call to review implementation.",
-          "effort": 3,
-          "payoff": 5,
-          "why_reps_miss": "Reps pitch IT security features instead of packaging the product as an easy solution to mandatory lawyer continuing education requirements."
-        },
-        {
-          "name": "Insurance Renewal Audits",
-          "signal": "Law firm publishes or shares updates regarding obtaining or renewing Cyber Liability Insurance policies.",
-          "why_it_works": "Cyber insurers now demand proof of documented, ongoing employee phishing training and testing before underwriting or renewing policies for law firms.",
-          "where": [
-            "Legal management association newsletters (ALA chapters)",
-            "LinkedIn posts from firm COOs or Executive Directors discussing risk management",
-            "Broker announcements (e.g., Aon, Marsh legal practice groups)",
-            "State bar liability carrier bulletins"
-          ],
-          "steps": [
-            "Monitor Association of Legal Administrators (ALA) local chapter newsletters and member updates.",
-            "Identify COOs or Executive Directors discussing insurance renewals or risk mitigation.",
-            "Draft a message focusing on carrier compliance requirements and automated reporting.",
-            "Reach out with resources showing how your simulation logs satisfy insurer audit questionnaires."
-          ],
-          "message": "Hi [Name], managing cyber insurance renewals for a 150-person firm right now is brutal—especially with carriers requiring proof of continuous phishing simulations. We help mid-size firms generate the exact compliance reports underwriters ask for, while keeping attorneys engaged. How seamless was your last policy audit?",
-          "next_step": "Provide a sample insurer compliance report template and offer to show how it automates vendor audit requirements.",
+          "message": "Hi [Name], congratulations on the recent additions to the team at [Company]. As you onboard new attorneys and their staff, keeping security training consistent across new users can get tricky. We provide phishing simulations and CLE courses built for law firms. Is that an area you are reviewing right now?",
+          "next_step": "Propose a quick call to discuss how automated onboarding modules fit into their current administrative workflow.",
           "effort": 3,
           "payoff": 4,
-          "why_reps_miss": "They focus exclusively on IT departments and miss the Executive Directors and COOs who own insurance, risk, and administrative overhead."
+          "why_reps_miss": "Reps view lateral moves strictly as a PR event rather than an operational trigger that strains internal IT and administrative resources."
         },
         {
-          "name": "New Office Launch & Expansion",
-          "signal": "A mid-size firm announces a geographic expansion, opening a new regional office, or merging with a smaller local boutique.",
-          "why_it_works": "Opening a new office introduces remote access points, unvetted local networks, and disparate IT setups that heighten security risks before standardization occurs.",
+          "name": "State Bar Annual CLE Deadlines",
+          "signal": "The approach of mandatory state bar continuing legal education reporting deadlines.",
+          "why_it_works": "Lawyers constantly look for efficient ways to fulfill ethics and technology CLE requirements before the reporting window closes.",
           "where": [
-            "Law.com regional law firm expansions",
-            "Local business journal legal section RSS feeds",
-            "Firm press release archives",
-            "LinkedIn company page growth updates"
+            "State bar association websites listing CLE reporting periods",
+            "Legal association event calendars"
           ],
           "steps": [
-            "Track regional law firm expansion news using Google Alerts and local business journals.",
-            "Confirm firm size falls within the 50-500 employee bracket.",
-            "Identify the IT Director or CIO responsible for standardizing the new infrastructure.",
-            "Initiate contact highlighting the security risks inherent in multi-office expansion."
+            "Identify states where annual or multi-year CLE reporting deadlines fall in the upcoming quarter.",
+            "Cross-reference firms headquartered in those jurisdictions with a headcount between 50 and 500.",
+            "Target the firm's Managing Partner or Director of Professional Development.",
+            "Send a message highlighting the dual benefit of security training and CLE credit fulfillment."
           ],
-          "message": "Hi [Name], congrats on the new regional office opening. Merging networks and onboarding new local staff always creates blind spots for social engineering attacks. We specialize in fast-rolling out legal security training across multi-office firms to get everyone on the same page. Open to comparing notes on how you're securing the new location?",
-          "next_step": "Discuss their timeline for network integration and offer a streamlined rollout plan for the new office staff.",
+          "message": "Hi [Name], with the upcoming CLE reporting deadline approaching for [Company], attorneys often look for efficient ways to knock out ethics and technology credits. Our security awareness courses are CLE-eligible and double as firm training. Would it be helpful to see our course catalog?",
+          "next_step": "Send the course catalog and offer a preview link for the firm's training coordinator.",
           "effort": 2,
           "payoff": 3,
-          "why_reps_miss": "Reps treat expansion strictly as a real estate or PR milestone rather than an operational trigger for security vulnerability."
+          "why_reps_miss": "Sales teams treat CLE compliance as a consumer sale for individual lawyers rather than an institutional perk for mid-size firm leadership."
+        },
+        {
+          "name": "Office Expansion and New Branch Openings",
+          "signal": "A mid-size law firm opens a new physical branch office in another city or state.",
+          "why_it_works": "Geographic expansion creates distributed network access points and increases the attack surface, prompting operations teams to tighten remote security protocols.",
+          "where": [
+            "Local business journals and legal trade publications",
+            "Firm website 'Locations' or 'News' pages",
+            "Google search: site:lawfirmwebsite.com/news 'new office'"
+          ],
+          "steps": [
+            "Search for regional legal news regarding new office openings for mid-size firms.",
+            "Confirm the firm size is within the 50-500 employee bracket.",
+            "Identify the Chief Operating Officer or IT Director via the firm's leadership directory.",
+            "Reach out to discuss securing distributed endpoints and remote staff."
+          ],
+          "message": "Hi [Name], saw [Company] is expanding with a new office location. Managing security awareness across multiple offices brings unique communication hurdles. We specialize in phishing-simulation training built specifically for law firms. Open to seeing a quick demo?",
+          "next_step": "Book a 15-minute meeting to discuss multi-office deployment and tracking.",
+          "effort": 3,
+          "payoff": 3,
+          "why_reps_miss": "Reps focus entirely on technology keywords instead of physical business growth indicators like real estate expansion."
         },
         {
           "name": "Legal Tech Stack Job Postings",
-          "signal": "A law firm posts a job opening for an Information Security Manager, Legal IT Administrator, or Compliance Officer.",
-          "why_it_works": "A new hire or dedicated role means leadership has unlocked budget and mandated a focus on security posture improvement, making them eager for turnkey solutions.",
+          "signal": "A law firm posts a job opening for an Information Security Manager or Compliance Officer.",
+          "why_it_works": "A newly created security role means budget has been allocated to protect firm data, and the incoming person will immediately look for turnkey employee training solutions.",
           "where": [
-            "Indeed job board search: \"law firm\" AND (\"information security\" OR \"compliance\")",
-            "LinkedIn Job Search filtered by Legal Services and 51-500 employees",
-            "ILTA (International Legal Technology Association) career center",
-            "Glassdoor job listings for mid-size firms"
+            "Indeed and LinkedIn Job search: 'law firm' AND ('information security' OR 'compliance') AND ('manager' OR 'director')",
+            "Law firm careers pages"
           ],
           "steps": [
-            "Scan legal job boards weekly for newly opened security or IT leadership roles.",
-            "Identify the incumbent IT Director or COO if the role is brand new, or the newly hired persona if listed.",
-            "Craft a message acknowledging the scaling of their security team and offering a turnkey training tool that lightens their load.",
-            "Send via LinkedIn or direct email."
+            "Monitor job boards daily for security and compliance roles posted by mid-size law firms.",
+            "Verify the firm size meets the 50-500 employee criteria.",
+            "Identify the hiring manager or COO listed on the job posting or firm directory.",
+            "Reach out to offer support for the new hire's security awareness mandate."
           ],
-          "message": "Hi [Name], noticed [Firm Name] is expanding its security team with the new [Job Title] posting. When a firm stands up dedicated security resources, training staff without annoying billable attorneys is priority one. We provide legal-specific phishing simulations that require zero internal maintenance. Are you currently evaluating training vendor options for the incoming team?",
-          "next_step": "Share a brief overview of how your platform integrates with existing tech stacks and requires zero administrative overhead from their new hire.",
+          "message": "Hi [Name], noticed [Company] is currently hiring for a security role. When that new team member starts, they will likely audit your phishing simulation training. We provide law firm-specific training with CLE credits. Worth a brief chat before they start?",
+          "next_step": "Share overview materials that the hiring manager can hand directly to the new security leader.",
           "effort": 2,
-          "payoff": 4,
-          "why_reps_miss": "They wait for the new hire to settle in for months instead of reaching out right when the job posting signals active budget and pain."
+          "payoff": 5,
+          "why_reps_miss": "Reps wait until the job is filled, missing the window when leadership is actively scoping out vendors to support the new role."
         },
         {
-          "name": "Bar Association Conference Speakers",
-          "signal": "An attorney or IT leader from a target law firm is scheduled to speak on a panel about legal ethics, data privacy, or cybersecurity at a state or national bar event.",
-          "why_it_works": "Speakers on legal tech and security are recognized thought leaders internally; engaging them on their published topics builds instant peer rapport.",
+          "name": "Bar Association Conference Presenters",
+          "signal": "Attorneys or IT leaders from mid-size law firms speaking on panels about ethics, risk management, or legal technology.",
+          "why_it_works": "Thought leaders speaking on risk management are acutely aware of employee vulnerability and are receptive to specialized training solutions.",
           "where": [
-            "ABA TECHSHOW speaker directory",
-            "State bar convention program agendas",
-            "Legal cybersecurity conference line-ups (e.g., LegalSEC Summit)",
-            "LinkedIn event pages for legal associations"
+            "State and national bar association conference speaker lists (e.g. ABA TECHSHOW, state bar CLE events)",
+            "Legal conference agendas"
           ],
           "steps": [
-            "Review speaker lists for upcoming legal tech and ethics conferences.",
-            "Filter for speakers working at mid-size law firms (50-500 employees).",
-            "Review their session abstract or talking points.",
-            "Reach out referencing their specific session topic with a thoughtful, non-salesy insight."
+            "Review speaker rosters for upcoming legal technology and bar association conferences.",
+            "Filter for partners, COOs, or IT directors speaking on cybersecurity, ethics, or firm management from 50-500 person firms.",
+            "Check their firm profile to ensure it fits the ICP.",
+            "Reference their speaking session in a direct outreach message."
           ],
-          "message": "Hi [Name], saw your upcoming session at the bar conference on protecting client confidentiality against modern phishing tactics. Spot on point regarding how sophisticated social engineering has become for law firms. We built a training platform specifically around those exact scenarios that also clears CLE requirements. Would love your perspective on how firms are tackling attorney engagement.",
-          "next_step": "Ask for their feedback on a specific industry trend they mentioned, then transition into a 15-minute virtual coffee to show the platform.",
+          "message": "Hi [Name], caught your session at the recent conference regarding firm risk management. Since you deal directly with these challenges at [Company], I thought you might appreciate our security awareness platform built exclusively for law firms, complete with CLE ethics courses. Do you have five minutes to connect?",
+          "next_step": "Reference their specific talk track in the meeting to align the product features with their stated philosophy on risk.",
           "effort": 3,
-          "payoff": 3,
-          "why_reps_miss": "Reps attend conferences as attendees looking for booths, ignoring the actual speakers who hold influence within target firms."
+          "payoff": 4,
+          "why_reps_miss": "Reps attend conferences to work booths instead of reviewing speaker lists beforehand to start targeted conversations with influential practitioners."
+        },
+        {
+          "name": "Law Firm Mergers",
+          "signal": "Two regional law firms announce plans to combine practices into a single entity.",
+          "why_it_works": "Merging two distinct employee bases requires standardizing security protocols and training programs across all personnel immediately.",
+          "where": [
+            "Law.com merger and acquisition trackers",
+            "Regional business journal legal columns"
+          ],
+          "steps": [
+            "Track firm merger announcements involving mid-size practices.",
+            "Verify the combined headcount falls into the 50-500 employee range.",
+            "Identify the Managing Partner or COO leading the integration committee.",
+            "Reach out to offer a standardized training solution for the merged workforce."
+          ],
+          "message": "Hi [Name], congratulations on the announced combination involving [Company]. Merging two teams makes standardizing security awareness training a major project. We offer phishing simulations and CLE-eligible courses built for law firms. Open to exploring how we simplify training integration?",
+          "next_step": "Schedule a scoping call with the operations lead handling the technology and training merger milestones.",
+          "effort": 4,
+          "payoff": 5,
+          "why_reps_miss": "Reps assume mergers are too chaotic for software sales, ignoring the immediate need for unified operational tools during the transition."
         }
       ]
     }
@@ -321,143 +332,137 @@ window.DEMO_DATA = [
       "tried": "Door-knocking office parks and running Google Ads."
     },
     "result": {
-      "icp_summary": "Independent medical/dental practices and medical office building property managers seeking reliable, infection-controlled commercial cleaning services.",
+      "icp_summary": "Independent and small-group medical and dental practices plus medical office building property managers.",
       "start_here": {
         "play_index": 0,
-        "reasoning": "The new dental practice license play targets businesses at their inception when establishing compliant vendor contracts is an urgent, top-of-mind priority."
+        "reasoning": "New medical practice licenses are public record, easy to verify, and represent an immediate need for infection-control cleaning before opening their doors."
       },
       "plays": [
         {
-          "name": "New Dental & Medical License Filings",
-          "signal": "A state dental board or medical board issues a newly approved practice license or corporate entity registration.",
-          "why_it_works": "New practices must pass health and safety inspections before treating patients, making secure, compliant janitorial contracting an immediate operational priority.",
+          "name": "New Practice State Licensing",
+          "signal": "A medical or dental practice has just been issued a new state medical board or health department license.",
+          "why_it_works": "New practices must set up facility operations and sanitation standards before treating patients, making them active buyers of janitorial services.",
           "where": [
-            "State Department of Health professional licensing portals",
-            "State Secretary of State business registration filings",
-            "Open-data municipal portals for new commercial business permits",
-            "Google site: search queries on state board domain extensions"
+            "State Department of Health professional licensing databases",
+            "State Dental Board public registry of new permits",
+            "Secretary of State new business filings"
           ],
           "steps": [
-            "Pull weekly lists of newly registered medical and dental LLCs or professional corporations from state public databases.",
-            "Cross-reference the business address with commercial real estate directories to filter out home-based practices.",
-            "Find the practice owner or newly appointed office manager on LinkedIn using the company name filter.",
-            "Send a lightweight, value-focused outreach message referencing their upcoming facility opening."
+            "Monitor weekly state health board or dental board public registry updates for newly issued facility licenses.",
+            "Cross-reference the practice name with their public website to confirm physical location details.",
+            "Locate the practice owner or office manager via the company's public website staff directory.",
+            "Send a direct outreach message referencing their new facility license."
           ],
-          "message": "Hi [Name], saw your new practice filing for [Company] in [City]. Before opening doors, healthcare boards require strict infection-control protocols that standard commercial cleaners often miss. We provide documented, medical-grade cleaning logs designed specifically for dental and medical offices. Are you currently locked in with a cleaning vendor for the new space, or open to a quick comparison?",
-          "next_step": "Offer a 10-minute site walk-through to review their architectural layout and provide a tailored compliance cleaning spec sheet.",
+          "message": "Hi [Name], I noticed [Company] recently received its new health facility license from the state board. As you get the space ready for patients, are you currently evaluating after-hours cleaning crews with infection-control training? We provide specialized janitorial services with documented logs for medical offices. Would it make sense to share a quick pricing overview?",
+          "next_step": "If they reply, ask about their target opening date or current cleaning arrangements, then offer a brief phone consultation to discuss a custom quote.",
           "effort": 2,
+          "payoff": 4,
+          "why_reps_miss": "Most reps wait until a physical office is open and already using a competitor rather than tracking early licensing paperwork."
+        },
+        {
+          "name": "Medical Building Tenancy Filings",
+          "signal": "A property manager of a medical office building files a new commercial lease or tenant build-out permit.",
+          "why_it_works": "Property managers oversee common areas and often influence or require standardized cleaning protocols across new tenant suites in medical buildings.",
+          "where": [
+            "Local municipal building department commercial permit portals",
+            "Commercial real estate broker announcements",
+            "Medical office building directory updates"
+          ],
+          "steps": [
+            "Search municipal building permit databases for commercial tenant alterations in medical office buildings.",
+            "Identify the property management company overseeing the building.",
+            "Find the property manager's contact details on the management firm's official website.",
+            "Reach out with a proposal tailored to medical office building cleaning standards."
+          ],
+          "message": "Hi [Name], I saw records for recent tenant build-outs at your medical office building. Property managers often need reliable after-hours crews to keep common areas and specialized suites clean for incoming medical tenants. We provide infection-control trained cleaning with documented logs. Are you currently reviewing cleaning vendors for the property?",
+          "next_step": "Propose a quick walk-through of the property to provide a comprehensive cleaning proposal.",
+          "effort": 3,
           "payoff": 5,
-          "why_reps_miss": "Most reps wait until a business is fully open and settled with an existing vendor, rather than catching them during the pre-launch vendor setup window."
+          "why_reps_miss": "Sales reps focus exclusively on tenants and overlook the property managers who control entire medical buildings."
         },
         {
-          "name": "Medical Office Building Tenant Turnover",
-          "signal": "A property manager of a medical office building lists a newly vacant or recently leased suite.",
-          "why_it_works": "Incoming medical tenants require deep terminal cleaning and ongoing specialized sanitation, and property managers often prefer standardized vendors across their building suites.",
+          "name": "Administrative Hiring Signals",
+          "signal": "A medical or dental practice posts a job opening for an Office Manager or Practice Administrator.",
+          "why_it_works": "New office managers are frequently tasked by practice owners with auditing existing vendor contracts, including janitorial services, to find better reliability.",
           "where": [
-            "LoopNet and Crexi commercial real estate listings for medical office buildings",
-            "Property management company websites managing local MOBs",
-            "Local business journal real estate transaction columns",
-            "CoStar property databases"
+            "Indeed employer search queries for medical office manager",
+            "LinkedIn job search filtered by healthcare services and administrative titles",
+            "ZipRecruiter local healthcare administration postings"
           ],
           "steps": [
-            "Monitor local medical office building leasing updates for newly signed tenant announcements.",
-            "Identify the property management company and the specific property manager overseeing the building.",
-            "Verify contact details via company staff directories or professional networking profiles.",
-            "Reach out directly to the property manager to offer turn-key cleaning solutions for incoming medical tenants."
+            "Search job boards for newly posted office manager or practice administrator roles at local medical practices.",
+            "Check the practice's official website to confirm their current location footprint.",
+            "Identify the practice owner or lead physician from the website team page.",
+            "Reach out to introduce your cleaning services right as the new administrative workflow is being established."
           ],
-          "message": "Hi [Name], noticed a new medical tenant signed at [Property Name]. Incoming practices usually need specialized infection-control prep before moving in, and property managers often look for reliable vendors who understand clinical standards. We handle medical-grade turnovers and ongoing janitorial for MOBs. Do you typically handle vendor introductions for new tenants, or do they source independently?",
-          "next_step": "Propose a preferred vendor agreement that saves the property manager time while maintaining high building standards.",
-          "effort": 3,
-          "payoff": 4,
-          "why_reps_miss": "Reps target the medical tenants directly instead of building leverage with the property managers who control multiple suites across entire buildings."
-        },
-        {
-          "name": "OSHA and Health Department Bulletin Watch",
-          "signal": "Local or federal health agencies publish updated infection control guidelines or compliance bulletins for outpatient clinics.",
-          "why_it_works": "Regulatory updates create immediate anxiety around compliance and documentation, making practice managers hyper-responsive to services that guarantee audit-ready cleaning logs.",
-          "where": [
-            "OSHA regional enforcement updates and local health department newsletters",
-            "State dental and medical board regulatory announcements",
-            "CDC healthcare infection control guideline updates",
-            "Association for Professionals in Infection Control and Epidemiology regional feeds"
-          ],
-          "steps": [
-            "Subscribe to regional health department and OSHA healthcare advisory feeds.",
-            "Build a targeted list of local independent clinics and dental practices in the affected jurisdiction.",
-            "Craft a helpful, non-alarmist message sharing how your cleaning logs map directly to the updated guidelines.",
-            "Reach out to office managers responsible for daily clinic operations."
-          ],
-          "message": "Hi [Name], with the recent updates to regional clinical hygiene guidelines, ensuring your cleaning logs are audit-ready can be a headache. Our crews are specifically trained in medical infection control, and we provide timestamped documentation after every clean. Are your current cleaning logs set up to pass a sudden health department check without extra prep?",
-          "next_step": "Send a sample digital cleaning log and offer a quick 10-minute audit of their current sanitization protocol.",
-          "effort": 3,
-          "payoff": 3,
-          "why_reps_miss": "Sales reps treat cleaning as a commodity rather than tying it to timely regulatory compliance and risk management."
-        },
-        {
-          "name": "Dental Practice Acquisition & Ownership Transition",
-          "signal": "An established dentist announces retirement or the practice is acquired by a new younger dentist or dental support group.",
-          "why_it_works": "New owners frequently audit all existing operating expenses and vendor contracts within their first 90 days to modernize operations.",
-          "where": [
-            "Dental practice transition broker websites (e.g., ADS Dental Practice Transitions)",
-            "Local dental society newsletters announcing practice sales and retirements",
-            "State corporate registry filings showing changes in corporate officers",
-            "LinkedIn announcements from incoming practice owners"
-          ],
-          "steps": [
-            "Track local dental transition broker announcements and dental society member news.",
-            "Identify the incoming owner or lead clinical director of the acquired practice.",
-            "Check practice online presence to confirm the transition is recent (under 90 days).",
-            "Send a concise message acknowledging the transition and offering a fresh vendor audit."
-          ],
-          "message": "Hi [Name], congratulations on taking over [Practice Name]. During a transition, reviewing legacy vendor contracts is usually on the checklist, especially for clinical cleaning where infection control is non-negotiable. We provide certified medical-grade cleaning with documented logs for local dental practices. Are you keeping the previous janitorial service, or evaluating options during the transition?",
-          "next_step": "Secure an introductory call with the new owner or practice manager to review custom cleaning specifications.",
-          "effort": 2,
-          "payoff": 4,
-          "why_reps_miss": "Reps miss ownership changes because they rely on static contact databases that take months to update after a buyout."
-        },
-        {
-          "name": "Office Manager Job Postings",
-          "signal": "A medical or dental practice posts a job opening for an 'Office Manager' or 'Practice Administrator'.",
-          "why_it_works": "New office managers are tasked with evaluating operational efficiencies and vendor performance to prove their value early in their tenure.",
-          "where": [
-            "Indeed and ZipRecruiter searches for 'Medical Office Manager' or 'Dental Practice Manager' with local filters",
-            "LinkedIn job search filtered by healthcare industry and administrative titles",
-            "State dental association career boards",
-            "Medical Group Management Association regional job boards"
-          ],
-          "steps": [
-            "Monitor active job listings for medical and dental office managers in your territory.",
-            "Identify the practice and find the managing partner or incoming administrative contact.",
-            "Reach out to welcome the hiring effort and address a common operational burden: managing the cleaning crew.",
-            "Position your service as a way to take vendor management completely off the new manager's plate."
-          ],
-          "message": "Hi [Name], saw you're hiring an office manager at [Practice Name]. One of the first headaches a new manager usually inherits is chasing down the night cleaning crew when standards slip. We provide medical-grade cleaning with strict logs so your next manager never has to babysit the janitors. Would it be helpful to compare notes on your current cleaning setup?",
-          "next_step": "Offer a seamless transition proposal that the incoming manager can easily plug into their operations manual.",
+          "message": "Hi [Name], I noticed [Company] is currently hiring a new office manager. During operational transitions, administrative teams often look at updating vendor contracts like cleaning services. We provide after-hours cleaning with infection-control trained crews and documented logs for medical offices. Would you be open to reviewing our service overview?",
+          "next_step": "Offer to send a digital information packet and check back once their administrative hire is settled in.",
           "effort": 2,
           "payoff": 3,
-          "why_reps_miss": "Reps view job postings exclusively as hiring signals for HR tools, ignoring the operational friction points that new hires are forced to fix."
+          "why_reps_miss": "Reps view job postings as a sign of internal chaos rather than an operational window to introduce vendor alternatives."
         },
         {
-          "name": "Local Healthcare Expansion and Remodel Permits",
-          "signal": "A medical or dental clinic pulls a municipal building or remodeling permit for suite expansion.",
-          "why_it_works": "Construction and remodeling generate heavy fine dust and biohazard risks, requiring specialized post-construction medical cleaning before clinical operations resume.",
+          "name": "Practice Expansion Footprint",
+          "signal": "An existing medical or dental practice announces the opening of a secondary physical location or suite.",
+          "why_it_works": "Scaling from one office to multiple locations strains current informal cleaning setups, forcing practices to find professional multi-site vendors.",
           "where": [
-            "Municipal building department online permit search portals",
-            "County commercial construction and remodeling permit feeds",
-            "Local commercial real estate development journals",
-            "BuildZoom or similar public permit aggregation tools"
+            "Google News searches for local dental practice expansions",
+            "Local business journal healthcare columns",
+            "Practice website news or blog announcements"
           ],
           "steps": [
-            "Search weekly municipal permit filings for medical, dental, clinic, and healthcare tenant improvements.",
-            "Record the practice name, address, and scope of construction.",
-            "Look up the practice owner or clinic director on professional directories.",
-            "Reach out just as construction nears completion to offer specialized post-construction clinical sanitation."
+            "Set up news alerts for local dental and medical practice expansions.",
+            "Verify the new site address and contact details on the practice website.",
+            "Locate the practice owner or operations director.",
+            "Initiate contact highlighting multi-site cleaning consistency and documented logs."
           ],
-          "message": "Hi [Name], saw that [Practice Name] pulled a remodeling permit for your space. Standard cleaners often leave behind fine drywall dust that violates medical air quality and sanitation standards. Our crews specialize in post-construction clinical terminal cleaning with full documentation. Are you handling construction cleanup in-house, or looking for a certified crew?",
-          "next_step": "Connect with the project lead or practice manager to provide a fixed-bid post-construction cleaning estimate.",
-          "effort": 4,
+          "message": "Hi [Name], congratulations on the expansion of [Company] to your new location. Managing multiple sites makes reliable vendor oversight tough. We handle after-hours cleaning with infection-control trained crews and documented cleaning logs across medical offices. Are you setting up cleaning services for the new space yet?",
+          "next_step": "Schedule a call to discuss pricing for both the existing and new locations.",
+          "effort": 3,
           "payoff": 4,
-          "why_reps_miss": "Reps only look for fully finished offices, completely missing the window when construction wraps up and specialized cleanup is urgently needed."
+          "why_reps_miss": "Most reps treat expanded practices the same as single-location micro-businesses and miss the operational shift."
+        },
+        {
+          "name": "Medical Association Directory Updates",
+          "signal": "A practice updates its listing in a regional dental society or medical association directory with new partner additions.",
+          "why_it_works": "Directory updates often signal ownership changes, newly added partners, or restructured practice groups that are re-evaluating operational overhead.",
+          "where": [
+            "State Dental Association member directory updates",
+            "County Medical Society member rosters",
+            "Local healthcare coalition membership lists"
+          ],
+          "steps": [
+            "Review quarterly updates on regional medical and dental association directories.",
+            "Note practices that have added partners or changed primary contact names.",
+            "Verify contact details on the practice's public website.",
+            "Send a targeted outreach message acknowledging the practice update."
+          ],
+          "message": "Hi [Name], I saw the recent update regarding the team structure at [Company] in the regional dental association directory. As your practice evolves, operational vendors often come up for review. We provide infection-control trained cleaning with documented logs for medical offices. Would you be open to a brief introductory chat?",
+          "next_step": "Ask if they are satisfied with their current vendor or if they are benchmarking new options.",
+          "effort": 3,
+          "payoff": 3,
+          "why_reps_miss": "Association directories are viewed as static networking lists rather than dynamic sources of organizational change."
+        },
+        {
+          "name": "Commercial Real Estate Listings",
+          "signal": "A medical office building property manager lists newly vacant medical suites available for lease.",
+          "why_it_works": "Property managers need pristine, ready-to-show common areas and vacant model suites to attract high-paying medical and dental tenants.",
+          "where": [
+            "LoopNet commercial real estate listings for medical office buildings",
+            "Local commercial brokerage availability reports",
+            "Property management company leasing pages"
+          ],
+          "steps": [
+            "Search LoopNet for medical office building suite vacancies in your target territory.",
+            "Identify the listing agent or property management firm.",
+            "Find the property manager's contact details on their company website.",
+            "Reach out offering specialized cleaning support for building common areas and vacant medical suites."
+          ],
+          "message": "Hi [Name], I noticed several medical suites listed as available for lease at your property. Showing clean, pristine spaces is vital for prospective medical tenants. We provide after-hours cleaning and infection-control trained crews for medical office buildings. Are you currently evaluating cleaning partners for the property's common areas or vacant suites?",
+          "next_step": "Propose a quick meeting to review property specs and provide a competitive building cleaning proposal.",
+          "effort": 2,
+          "payoff": 4,
+          "why_reps_miss": "Reps target the medical tenants inside the building instead of the property managers who oversee the whole facility."
         }
       ]
     }

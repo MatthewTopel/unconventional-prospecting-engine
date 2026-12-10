@@ -111,7 +111,14 @@ RULES FOR QUALITY
 - Be SPECIFIC to the input. Name real, well-known public data sources, directories, job boards, marketplaces, associations, events, or government databases that actually fit this market. Give concrete search strings (e.g. Google site: searches, job board queries) where useful.
 - Do NOT give generic advice like "use LinkedIn", "attend networking events" or "build a referral program" unless you make it specific and non-obvious for this market.
 - Do not repeat what the seller already tried; go beyond it.
-- Never invent statistics, results, customer names, or private individuals. Use job titles, not people's names. Use placeholders like [Name], [Company] in messages.
+- Never invent statistics, results, customer names, or private individuals. Use job titles, not people's names.
+
+NO INVENTED CLAIMS (mandatory, applies to every field, especially messages)
+- Never cite or imply a law, regulation, guideline, bulletin, standard, or requirement unless it is widely known AND you name it specifically (e.g. "CAN-SPAM", "HIPAA"). If you are not sure one exists, leave it out entirely. Do not hedge with "if your state requires..." or "recent updates to guidelines"; just drop the idea.
+- No false urgency: no invented deadlines, no "everyone is scrambling", no "before an inspection".
+- Never claim certifications, credentials, integrations, time savings, guarantees, or results for the seller's product unless they appear in the product description above. Describe the product only with what the seller wrote.
+- In messages, never assume the prospect's size, headcount, situation, or feelings (e.g. "a 150-person firm", "you're scrambling", "drowning in admin"). Reference only the observable trigger, then ask.
+- Placeholders: the ONLY allowed bracket placeholders are [Name] (the recipient's first name) and [Company] (their business name). No other brackets such as [Partner Name], [POS System], [City], [Job Title], [Building Name]; use natural generic wording instead ("your new partner", "your POS", "your area").
 - Effort and payoff are honest 1-5 estimates (1 = very low, 5 = very high). Spread them out; not every play is a 5.
 
 ETHICS GUARDRAILS (mandatory)
@@ -119,6 +126,7 @@ ETHICS GUARDRAILS (mandatory)
 - No deceptive outreach: no fake familiarity, no false urgency, no pretending to be a customer or patient, no misleading subject lines.
 - Respect opt-outs and CAN-SPAM (and similar laws): honest identity, a way to opt out on email sequences.
 - When a signal is sensitive (a breach, complaints, bad reviews, layoffs), be tactful: never shame the prospect or quote complaints back at them.
+- Contact finding: only through the company's own public website, public business registries (e.g. Secretary of State filings), or LinkedIn company pages. Never suggest email-finder or lookup tools, never guess personal email addresses, never use purchased lists.
 
 FOR EACH PLAY RETURN
 - name: catchy, short play name (2-6 words)
