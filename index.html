@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unconventional Prospecting Engine · Matthew Topel</title>
+  <meta name="description" content="Describe what you sell and who you sell to. Get tailored, signal-based prospecting plays most reps never run, with ready-to-send first messages." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;600;700&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Unconventional Prospecting Engine, back to top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32"><circle cx="16" cy="16" r="14" fill="var(--lime)" stroke="var(--ink)" stroke-width="2"/><circle cx="16" cy="16" r="8" fill="var(--paper)" stroke="var(--ink)" stroke-width="2"/><circle cx="16" cy="16" r="3" fill="var(--ink)"/></svg>
+      </span>
+      <span class="brand-name">Unconventional<br class="br-mobile" /> Prospecting Engine</span>
+    </a>
+    <nav class="header-links" aria-label="About the author">
+      <a href="https://matthewtopel.com" target="_blank" rel="noopener">by Matthew Topel</a>
+      <a class="gh" href="https://github.com/MatthewTopel" target="_blank" rel="noopener" aria-label="Matthew Topel on GitHub">
+        <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        <span>GitHub</span>
+      </a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <p class="eyebrow">AI sales tool · signal-based prospecting</p>
+      <h1>Find the buyers your competitors <mark>never look for.</mark></h1>
+      <p class="lede">Tell it what you sell and who buys it. It returns 6-8 prospecting plays built on real buying triggers (permits, hires, law changes, tech stacks, public complaints), with exactly where to look and a first message ready to send.</p>
+      <ul class="hero-stats" aria-label="What you get">
+        <li><strong>6-8</strong><span>tailored plays</span></li>
+        <li><strong>1</strong><span>"start here" pick</span></li>
+        <li><strong>&lt;90</strong><span>word openers</span></li>
+        <li><strong>$0</strong><span>to run</span></li>
+      </ul>
+    </section>
+
+    <section class="panel" aria-labelledby="mode-title">
+      <div class="mode-row">
+        <h2 id="mode-title" class="label">Mode</h2>
+        <div class="mode-toggle" role="radiogroup" aria-label="Choose mode">
+          <button type="button" class="mode-btn" role="radio" aria-checked="true" data-mode="demo">Demo mode <small>no key needed</small></button>
+          <button type="button" class="mode-btn" role="radio" aria-checked="false" data-mode="live">Live mode <small>your Gemini key</small></button>
+        </div>
+      </div>
+
+      <!-- DEMO PICKER -->
+      <div class="demo-picker" id="demo-picker">
+        <p class="hint">Pick an example. It fills the form and shows a saved result instantly.</p>
+        <div class="demo-chips" id="demo-chips"></div>
+      </div>
+
+      <!-- KEY -->
+      <div class="key-box" id="key-box" hidden>
+        <label for="api-key" class="label">Use your own free Gemini key</label>
+        <p class="hint">Get one in a minute at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>. It is saved only in this browser (localStorage) and sent only to Google.</p>
+        <div class="key-row">
+          <input id="api-key" type="password" autocomplete="off" spellcheck="false" placeholder="Paste your Gemini API key" />
+          <button type="button" class="btn btn-ghost" id="save-key">Save key</button>
+          <button type="button" class="btn btn-ghost" id="clear-key">Clear</button>
+        </div>
+        <p class="key-status" id="key-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <!-- FORM -->
+      <form id="prospect-form" class="form" novalidate>
+        <div class="field field-wide">
+          <label for="product">What do you sell? <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="product" name="product" rows="2" required placeholder="e.g. Payroll and tip-management software built for restaurants"></textarea>
+        </div>
+        <div class="field field-wide">
+          <label for="icp">Who do you sell to? (ideal customer) <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="icp" name="icp" rows="2" required placeholder="e.g. Independent restaurants with 1-3 locations, 15-60 staff. Buyer is the owner or GM."></textarea>
+        </div>
+        <div class="field">
+          <label for="deal">Deal size or price range <span class="opt">optional</span></label>
+          <input id="deal" name="deal" type="text" placeholder="e.g. $150-$400 / location / month" />
+        </div>
+        <div class="field">
+          <label for="tried">What have you already tried? <span class="opt">optional</span></label>
+          <input id="tried" name="tried" type="text" placeholder="e.g. Cold calling from Google Maps" />
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary" id="run-btn">
+            <span class="btn-label">Generate my plays</span>
+            <span class="spinner" aria-hidden="true"></span>
+          </button>
+          <p class="guardrail"><span aria-hidden="true">🛡️</span> Public signals only. No scraping personal data against site terms, no deceptive outreach, respect opt-outs and CAN-SPAM.</p>
+        </div>
+      </form>
+    </section>
+
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+
+    <section id="results" class="results" aria-labelledby="results-title" hidden>
+      <div class="results-head">
+        <p class="eyebrow" id="results-source"></p>
+        <h2 id="results-title">Your prospecting <mark>playbook</mark></h2>
+        <div class="icp-strip">
+          <span class="label">ICP in one line</span>
+          <p id="icp-summary"></p>
+        </div>
+      </div>
+
+      <article id="start-here" class="start-here" aria-label="Start here pick"></article>
+
+      <div class="overview">
+        <section class="matrix-card" aria-labelledby="matrix-title">
+          <div class="card-top">
+            <h3 id="matrix-title">Effort vs. payoff</h3>
+            <span class="label">click a dot to jump</span>
+          </div>
+          <div id="matrix" class="matrix"></div>
+        </section>
+
+        <section class="legend-card" aria-labelledby="legend-title">
+          <h3 id="legend-title">How to read it</h3>
+          <ul class="quad-legend">
+            <li><span class="sw sw-quick"></span><div><strong>Quick wins</strong><p>Low effort, high payoff. Run these this week.</p></div></li>
+            <li><span class="sw sw-bet"></span><div><strong>Big bets</strong><p>Worth it, but plan the time. Build these over a month.</p></div></li>
+            <li><span class="sw sw-fill"></span><div><strong>Fill-ins</strong><p>Easy and decent. Good for slow afternoons.</p></div></li>
+            <li><span class="sw sw-pit"></span><div><strong>Skip for now</strong><p>Hard and modest. Only after the rest are working.</p></div></li>
+          </ul>
+          <p class="fine">Effort and payoff are the AI's 1-5 estimates for your input, not measured results. Test them with real reps.</p>
+        </section>
+      </div>
+
+      <div class="toolbar" role="toolbar" aria-label="Filter and sort plays">
+        <div class="filters" id="filters" role="group" aria-label="Filter by quadrant">
+          <button type="button" class="chip is-on" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="quick" aria-pressed="false">Quick wins</button>
+          <button type="button" class="chip" data-filter="bet" aria-pressed="false">Big bets</button>
+          <button type="button" class="chip" data-filter="fill" aria-pressed="false">Fill-ins</button>
+          <button type="button" class="chip" data-filter="pit" aria-pressed="false">Skip for now</button>
+        </div>
+        <div class="sort">
+          <label for="sort" class="label">Sort</label>
+          <select id="sort">
+            <option value="ratio">Best payoff for effort</option>
+            <option value="payoff">Highest payoff</option>
+            <option value="effort">Lowest effort</option>
+            <option value="original">Original order</option>
+          </select>
+        </div>
+      </div>
+      <p class="count" id="count" aria-live="polite"></p>
+
+      <div id="plays" class="plays"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built by <a href="https://matthewtopel.com" target="_blank" rel="noopener">Matthew Topel</a> · Powered by Google Gemini (free tier)</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="demo-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
