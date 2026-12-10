@@ -25,7 +25,7 @@ Most outbound looks the same: pull a list from LinkedIn or Google Maps, send the
    - **Demo mode** (default, no key): choose one of 3 saved examples (payroll software for restaurants, cybersecurity training for law firms, cleaning for medical and dental offices) and see a full playbook instantly.
    - **Live mode**: paste your own free Google Gemini key and run it on any product and customer.
 2. Fill in what you sell, who you sell to, and optionally your deal size and what you have already tried.
-3. The app sends one prompt to Google Gemini asking for structured JSON, then renders:
+3. The app sends one prompt to Google Gemini asking for structured JSON. It tries Gemini Flash first and automatically falls back to Gemini Flash-Lite if a model is busy or unavailable, then shows which model answered. Then it renders:
    - a one-line ICP summary and a highlighted **Start here** play,
    - an **effort vs. payoff matrix** (hand-built SVG, click a dot to jump to the play),
    - colorful **play cards** with the signal, why it works, where to find leads, step-by-step instructions, a first message with a **Copy** button, how to turn it into a meeting, and why most reps miss it,
@@ -40,11 +40,11 @@ Most outbound looks the same: pull a list from LinkedIn or Google Maps, send the
 ## Tech
 
 - Vanilla HTML, CSS and JavaScript. No frameworks, no build step, no libraries.
-- Google Gemini API (`gemini-2.5-flash`) called directly from the browser with JSON output.
+- Google Gemini API on the free tier, called directly from the browser with JSON output: Gemini Flash (`gemini-flash-latest`) with automatic fallback to Flash-Lite (`gemini-flash-lite-latest`).
 - The effort vs. payoff matrix is plain SVG.
 - Runs from a local file, costs $0, no tracking or analytics.
 
-> Note: the demo examples in `demo-data.js` are placeholder data written to show the format. Effort and payoff scores are AI estimates, not measured results.
+> Note: the 3 demo results in `demo-data.js` are real, unedited Gemini output for the example inputs. Like any AI output, the sources and claims should be checked before you use them, and effort/payoff scores are AI estimates, not measured results.
 
 ---
 

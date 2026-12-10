@@ -370,11 +370,13 @@ input:focus-visible, textarea:focus-visible, select:focus-visible { background: 
 @media (max-width: 640px) {
   body { font-size: 16px; }
   main { padding: 0 14px; }
-  .site-header { padding: 16px 14px; }
-  .brand-name { font-size: 16px; }
+  .site-header { padding: 16px 14px; gap: 8px; }
+  .brand { gap: 8px; min-width: 0; }
+  .brand-name { font-size: 15px; }
+  .header-links { gap: 6px; flex: 0 0 auto; }
   .br-mobile { display: inline; }
   .brand-mark svg { width: 28px; height: 28px; }
-  .header-links a { padding: 5px 10px; font-size: 13px; }
+  .header-links a { padding: 5px 9px; font-size: 12.5px; }
   .header-links .gh span { display: none; }
   .header-links a { white-space: nowrap; }
   .start-here::after { display: none; }

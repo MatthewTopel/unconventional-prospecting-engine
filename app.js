@@ -2,7 +2,7 @@
  * Vanilla JS. No build step, no libraries. Works from file://.
  * AI: Google Gemini REST API, called straight from the browser with the user's own key.
  */
-const MODEL = "gemini-2.5-flash";
+const MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"];
 const API_URL = (model) => `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
 const KEY_STORAGE = "upe_gemini_key";
 
@@ -162,54 +162,59 @@ class FriendlyError extends Error {
   constructor(title, detail) { super(title); this.title = title; this.detail = detail; }
 }
 
+// Try each model in MODELS order. Move on for "model unavailable / busy" errors
+// (404, 429, 500, 503); stop right away for key problems (400/401/403).
 async function callGemini(input, key) {
   const body = {
     contents: [{ role: "user", parts: [{ text: buildPrompt(input) }] }],
     generationConfig: { responseMimeType: "application/json", temperature: 0.9 }
   };
+  let lastStatus = 0;
+  for (const model of MODELS) {
+    let res;
+    try {
+      res = await fetch(API_URL(model), {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+        body: JSON.stringify(body)
+      });
+    } catch {
+      throw new FriendlyError("Could not reach Google", "Check your internet connection (or an ad blocker) and try again.");
+    }
 
-  let res;
-  try {
-    res = await fetch(API_URL(MODEL), {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "x-goog-api-key": key },
-      body: JSON.stringify(body)
-    });
-  } catch {
-    throw new FriendlyError("Could not reach Google", "Check your internet connection (or an ad blocker) and try again.");
+    let json = null;
+    try { json = await res.json(); } catch { /* non-JSON error page */ }
+
+    if (!res.ok) {
+      const msg = (json && json.error && json.error.message) || "";
+      const reason = JSON.stringify((json && json.error && json.error.details) || "");
+      if (res.status === 400 && /API_KEY_INVALID|API key not valid/i.test(msg + reason)) {
+        throw new FriendlyError("That API key did not work", "Google says the key is not valid. Copy it again from aistudio.google.com/apikey and paste the whole thing.");
+      }
+      if (res.status === 401 || res.status === 403) {
+        throw new FriendlyError("Key not allowed", "This key does not have access to the Gemini API. Create a fresh key at aistudio.google.com/apikey.");
+      }
+      if ([404, 429, 500, 503].includes(res.status)) { lastStatus = res.status; continue; }
+      throw new FriendlyError(`Request failed (${res.status})`, msg || "Something went wrong talking to Gemini.");
+    }
+
+    const cand = json && json.candidates && json.candidates[0];
+    const text = cand && cand.content && cand.content.parts && cand.content.parts.map((p) => p.text || "").join("");
+    if (!text) {
+      const why = (cand && cand.finishReason) || (json && json.promptFeedback && json.promptFeedback.blockReason) || "empty response";
+      throw new FriendlyError("Gemini returned nothing", `The response came back empty (${why}). Try rewording your input.`);
+    }
+    return { data: parseJsonLoose(text), model };
   }
 
-  let json = null;
-  try { json = await res.json(); } catch { /* non-JSON error page */ }
-
-  if (!res.ok) {
-    const msg = (json && json.error && json.error.message) || "";
-    const reason = JSON.stringify((json && json.error && json.error.details) || "");
-    if (res.status === 429) {
-      throw new FriendlyError("Rate limit hit (429)", "The free Gemini tier allows a limited number of requests per minute and per day. Wait a minute and try again, or switch to Demo mode.");
-    }
-    if (res.status === 400 && /API_KEY_INVALID|API key not valid/i.test(msg + reason)) {
-      throw new FriendlyError("That API key did not work", "Google says the key is not valid. Copy it again from aistudio.google.com/apikey and paste the whole thing.");
-    }
-    if (res.status === 401 || res.status === 403) {
-      throw new FriendlyError("Key not allowed", "This key does not have access to the Gemini API. Create a fresh key at aistudio.google.com/apikey.");
-    }
-    if (res.status === 404) {
-      throw new FriendlyError("Model not found", `Google could not find the model "${MODEL}". It may have been renamed.`);
-    }
-    if (res.status >= 500) {
-      throw new FriendlyError("Gemini is having a moment", "Google's servers returned an error. Try again in a minute.");
-    }
-    throw new FriendlyError(`Request failed (${res.status})`, msg || "Something went wrong talking to Gemini.");
+  // Every model failed with a "try another model" error.
+  if (lastStatus === 429) {
+    throw new FriendlyError("Rate limit hit (429)", "The free Gemini tier allows a limited number of requests per minute and per day. Wait a minute and try again, or switch to Demo mode.");
   }
-
-  const cand = json && json.candidates && json.candidates[0];
-  const text = cand && cand.content && cand.content.parts && cand.content.parts.map((p) => p.text || "").join("");
-  if (!text) {
-    const why = (cand && cand.finishReason) || (json && json.promptFeedback && json.promptFeedback.blockReason) || "empty response";
-    throw new FriendlyError("Gemini returned nothing", `The response came back empty (${why}). Try rewording your input.`);
+  if (lastStatus === 404) {
+    throw new FriendlyError("Models not available", `Google could not serve any of: ${MODELS.join(", ")}. They may have been renamed.`);
   }
-  return parseJsonLoose(text);
+  throw new FriendlyError("Gemini is busy right now", "Google's servers are overloaded (" + (lastStatus || "error") + "). Try again in a minute, or switch to Demo mode.");
 }
 
 function parseJsonLoose(text) {
@@ -496,7 +501,7 @@ function loadDemo(id, scroll = true) {
   fillForm(demo.input);
   clearStatus();
   try {
-    renderResults(normalize(demo.result), `Demo mode · saved example: ${demo.label}`);
+    renderResults(normalize(demo.result), `Demo mode · saved example: ${demo.label}` + (demo.model ? ` · Generated by ${demo.model}` : ""));
     if (scroll) $("#results").scrollIntoView({ behavior: "smooth", block: "start" });
   } catch {
     showStatus("error", "Demo data is broken", "The saved example could not be read. Check demo-data.js.");
@@ -540,12 +545,12 @@ async function onSubmit(e) {
   setRunning(true);
   showLoading();
   try {
-    const raw = await callGemini(input, key);
+    const { data: raw, model } = await callGemini(input, key);
     let data;
     try { data = normalize(raw); } catch { throw new FriendlyError("Could not read the AI's answer", "Gemini replied, but the plays were missing. Click Generate again."); }
     stopLoading();
     clearStatus();
-    renderResults(data, `Live mode · generated by ${MODEL}`);
+    renderResults(data, `Live mode · Generated by ${model}`);
     $("#results").scrollIntoView({ behavior: "smooth", block: "start" });
   } catch (err) {
     stopLoading();
